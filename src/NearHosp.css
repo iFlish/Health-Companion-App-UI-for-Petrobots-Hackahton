@@ -1,0 +1,31 @@
+.Main-Container-Map{
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  max-width: 800px;
+  padding-left: 200px;
+
+}
+
+.map-box-container{
+
+  background-color: black;
+  height: 75%;
+  width: 75%;
+  border-radius: 30px;
+  margin-bottom: 50px;
+  text-align: center;
+
+}
+
+.input-map{
+  height: 50px;
+  width: 300px;
+  padding-left: 30px;
+  border-radius: 30px;
+  border: none;
+  background-color: #00feba;
+}

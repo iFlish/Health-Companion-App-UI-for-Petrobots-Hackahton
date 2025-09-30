@@ -1,0 +1,50 @@
+.MainMenu-container {
+  width: 200px;
+  max-width: 200px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #4fd3a7;
+}
+
+
+
+.sidebar{
+
+  padding-left: 10px;
+  min-height: 100vh;
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: #4fd3a7;
+  padding: 25px 15px;
+  align-items: center;
+}
+
+.sidebar img{
+  max-width: 40px;
+  cursor: pointer;
+  
+}
+
+
+.MainMenu-container{
+
+  display: flex;
+  
+
+}
+
+.menu-options{
+  margin-bottom: 20px;
+  margin-left: 15px;
+
+}
+
+.home{
+  margin-bottom: 40px;
+}
+
+.user{
+  margin-right: 65px;
+}

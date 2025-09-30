@@ -1,0 +1,28 @@
+.profile-container{
+  flex: 1; 
+  display: flex;
+  
+  flex-direction: column;
+  height: 100vh;
+  align-items: center;
+  justify-content: center;
+  margin-left: 0px;
+  max-width: 800px;
+  padding-left: 300px;
+  background-color: #00feba ;
+}
+
+.account-info ,.medical-info{
+  background-color:#067b5b;
+  min-width: 500px;
+  min-height: 200px;
+  border-radius: 20px;
+  padding: 20px;
+  margin-bottom:20px ;
+
+}
+
+.info-container{
+  display: flex;
+  
+}
